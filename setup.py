@@ -37,7 +37,7 @@ setup(
     python_requires=">=3.14",
     install_requires=REQUIREMENTS,
     classifiers=[
-        "Development Status :: 3 - Alpha",
+        "Development Status :: 5 - Production/Stable",
         "Intended Audience :: Developers",
         "Intended Audience :: System Administrators",
         "Operating System :: POSIX",
