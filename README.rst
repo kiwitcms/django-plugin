@@ -42,6 +42,22 @@ When you run ``./manage.py test`` Django looks at the ``TEST_RUNNER`` setting
 to determine what to do.
 
 
+Stable test case identification
+-------------------------------
+
+Test methods can be decorated with ``@TestCase`` from
+``tcms_api.plugin_helpers`` to reuse an existing TestCase or to specify
+additional TestCase fields::
+
+    import unittest
+    from tcms_api.plugin_helpers import TestCase
+
+    class CouponTests(unittest.TestCase):
+        @TestCase(id=45)
+        def test_coupon_guest(self):
+            ...
+
+
 Changelog
 ---------
 

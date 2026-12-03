@@ -27,7 +27,10 @@ class KiwiTCMSIntegrationMixin:  # pylint: disable=invalid-name
 
     def startTest(self, test):
         super().startTest(test)
-        test_case, _ = self.backend.test_case_get_or_create(self.getDescription(test))
+        test_method = getattr(test, getattr(test, "_testMethodName", ""), None)
+        test_case, _ = self.backend.test_case_get_or_create(
+            self.getDescription(test), test_method
+        )
         self.backend.add_test_case_to_plan(test_case["id"], self.backend.plan_id)
         self.test_executions = self.backend.add_test_case_to_run(
             test_case["id"], self.backend.run_id
