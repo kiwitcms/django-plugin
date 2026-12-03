@@ -65,10 +65,8 @@ v17.3 (03 Dec 2026)
 ~~~~~~~~~~~~~~~~~~~
 
 - Update tcms-api from 12.7 to 17.3
-- Support the ``@TestCase`` decorator for stable test case identification
-- Add unit tests for the plugin backend
-- Install setuptools in the development environment
-- Mark the package as production stable
+- Support the ``@tcms_api.plugin_helpers.TestCase`` decorator for
+  stable test case identification
 
 
 v16.1 (16 Jun 2026)
